@@ -1,0 +1,31 @@
+name: ebook_reader_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Thêm SharedPreferences để lưu cài đặt (font size, theme, trang cuối)
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Khai báo file sách trong assets
+  assets:
+    - assets/books/book_1.txt
+    - assets/books/book_2.txt
